@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+    <style>
+    body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: url('https://images.unsplash.com/photo-1508261305430-be4950a1c8f7?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        
+        .overlay {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(8px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.4s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to   { opacity: 1; }
+        }
+
+        .modal {
+            background: white;
+            width: 380px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            animation: slideUp 0.4s;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(40px); opacity: 0; }
+            to   { transform: translateY(0); opacity: 1; }
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .modal input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 10px;
+            border: 1px solid #aaa;
+            font-size: 15px;
+        }
+
+        .modal button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 10px;
+            background: #ff4d4d;
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .modal button:hover {
+            background: #e60000;
+        }
+
+        .close-btn {
+            text-align: center;
+            padding: 7px;
+            cursor: pointer;
+            color: #444;
+            font-size: 14px;
+        }
+
+        .top-buttons {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        .top-buttons button {
+            padding: 10px 20px;
+            margin-left: 10px;
+            border: none;
+            background: white;
+            color: #333;
+            cursor: pointer;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .top-buttons button:hover {
+            background: #ff4d4d;
+            color: white;
+        }
+
+    </style>
+</head>
+<body style="background-color: skyblue">
+     <div class="top-buttons">
+        <button onclick="openModal('login')">Login</button>
+        <button onclick="openModal('signup')">Sign Up</button>
+    </div>
+    <div class="overlay" id="overlay">
+        <div class="modal" id="modal">
+            <h2 id="formTitle">Login</h2>
+
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Password">
+
+            <div id="extraSignup" style="display:none;">
+                <input type="text" placeholder="Full Name">
+                <input type="text" placeholder="Country">
+            </div>
+
+            <button id="submitBtn" onclick="submitForm()">Continue</button>
+
+            <div class="close-btn" onclick="closeModal()">Close</div>
+        </div>
+    </div>
+<div class="hehe">
+
+    <div class="hehe-text">
+        <h1>Explore The World With Us</h1>
+        <p>Your journey begins here. Find the best flights, tours, and travel experiences.</p>
+
+        <button class="hehe-btn" onclick="openModal('signup')">
+            Get Started
+        </button>
+    </div>
+
+</div>
+<section class="service">
+    <h2>Our Travel Services</h2>
+    <div class="service-box">
+
+        <div class="box">
+            <h3> World Tours</h3>
+            <p>Visit the most beautiful destinations with affordable tour packages.</p>
+        </div>
+
+        <div class="box">
+            <h3> Flight Booking</h3>
+            <p>Book domestic & international flights at the best prices.</p>
+        </div>
+
+        <div class="box">
+            <h3>Hotels</h3>
+            <p>Find luxury hotels and cozy stays all over the world.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+    </div>
+</section>
+<footer>
+    <p>© 2025 Travel & Tours. All rights reserved.</p>
+</footer>
+
+    <script src="login.js"></script>
+</body>
+</html>

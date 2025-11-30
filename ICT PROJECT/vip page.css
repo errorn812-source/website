@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: black;
+}
+h1{
+    color: aliceblue;
+    margin-left: 41%;
+    margin-top: 30px;
+}
+form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 20px;
+}
+form label{
+    margin-top: 10px;
+    color: aliceblue;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+form input{
+    padding: 10px;
+    border-radius: 10px;
+}
+#btn{
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    cursor: pointer;
+}
+#btn:hover{
+    background-color: red;
+    color: aliceblue;
+    
+}
